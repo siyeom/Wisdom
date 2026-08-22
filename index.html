@@ -170,20 +170,34 @@
   .about h2{color:var(--parchment); font-size:clamp(1.8rem, 4vw, 2.3rem); margin-bottom:1.6rem;}
   .about p{color:rgba(246,240,226,0.78); margin:0 0 1.2rem;}
   .about .eyebrow{color:var(--gold-bright);}
-  .support{
+  .contact-email{color:rgba(246,240,226,0.78);}
+  .contact-email a{color:var(--gold-bright); text-decoration:underline; text-underline-offset:2px;}
+  .contact-email a:hover{color:var(--gold);}
+  .contact{
     background:var(--ink); color:var(--parchment); text-align:center;
     padding:0 1.6rem 4.5rem;
   }
-  .support-inner{max-width:var(--measure); margin:0 auto; padding-top:0.5rem; border-top:1px solid var(--rule-dark);}
-  .support p{color:rgba(246,240,226,0.72); max-width:40ch; margin:1.6rem auto 1.8rem; font-size:0.98rem;}
-  .support .paypal-btn{
+  .contact-inner{max-width:var(--measure); margin:0 auto; padding-top:0.5rem; border-top:1px solid var(--rule-dark);}
+  .contact p.lead{color:rgba(246,240,226,0.72); max-width:40ch; margin:1.6rem auto 1.8rem; font-size:0.98rem;}
+  .contact .mail-btn{
+    display:inline-flex; align-items:center; gap:0.6rem;
+    background:transparent; color:var(--gold-bright);
+    border:1px solid var(--gold);
+    font-family:'IBM Plex Mono', monospace; font-size:0.82rem; letter-spacing:0.04em;
+    text-decoration:none; padding:0.85rem 1.7rem; border-radius:2px;
+    transition:background 0.2s ease, color 0.2s ease;
+  }
+  .contact .mail-btn:hover{background:var(--gold); color:var(--ink);}
+  .contact .mail-btn svg{width:16px; height:16px; flex-shrink:0;}
+  .btn-row{display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:1rem;}
+  .btn-row .paypal-btn{
     display:inline-flex; align-items:center; gap:0.6rem;
     background:var(--gold); color:var(--ink);
     font-family:'IBM Plex Mono', monospace; font-size:0.82rem; letter-spacing:0.04em; text-transform:uppercase;
-    text-decoration:none; padding:0.9rem 1.8rem; border-radius:2px;
+    text-decoration:none; padding:0.85rem 1.7rem; border-radius:2px;
     transition:background 0.2s ease;
   }
-  .support .paypal-btn:hover{background:var(--gold-bright);}
+  .btn-row .paypal-btn:hover{background:var(--gold-bright);}
   footer{
     background:var(--ink); color:rgba(246,240,226,0.45); text-align:center; padding:2.2rem 1.6rem 3rem;
     font-family:'IBM Plex Mono', monospace; font-size:0.7rem; letter-spacing:0.05em; border-top:1px solid var(--rule-dark);
@@ -872,11 +886,17 @@
   </div>
 </section>
 
-<section class="support">
-  <div class="support-inner">
-    <div class="eyebrow">Support This Work</div>
-    <p>If <em>Wisdom Theology</em> has been meaningful to you, consider supporting the author&rsquo;s continued writing and ministry.</p>
-    <a class="paypal-btn" href="https://paypal.me/davidyeom" target="_blank" rel="noopener">Donate via PayPal</a>
+<section class="contact">
+  <div class="contact-inner">
+    <div class="eyebrow">Get in Touch</div>
+    <p class="lead">Questions, feedback, or a word of encouragement&mdash;David would love to hear from you.</p>
+    <div class="btn-row">
+      <a class="mail-btn" href="mailto:syeomdavid@gmail.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="1.5"/><path d="M3 6.5l9 6.5 9-6.5"/></svg>
+        syeomdavid@gmail.com
+      </a>
+      <a class="paypal-btn" href="https://paypal.me/davidyeom" target="_blank" rel="noopener">Donate via PayPal</a>
+    </div>
   </div>
 </section>
 
